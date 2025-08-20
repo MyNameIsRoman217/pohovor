@@ -1,0 +1,90 @@
+body{
+    font-size: Arial sans-serif;
+    color: #000033;
+    margin: 0;
+    background-color: whitesmoke;
+    display: flex;
+    flex-direction: column;
+
+}
+header{
+    background-color: #1c3245;
+    color: whitesmoke;
+    text-align: center;
+    padding: 1rem 1rem;
+}
+footer{
+    background-color: #1c3245;
+    color: whitesmoke;
+    text-align: center;
+    padding: 0.5rem;
+    margin-top: auto;
+    
+}
+
+.stred{
+    background-color: antiquewhite;
+    text-align: center;
+    color: #000055;
+
+}
+main {
+    flex: 1;
+}
+.pole{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 2rem auto;
+    gap: 12px;
+ 
+}
+html, body {
+    height: 100%;
+}
+
+.pole button {
+    background-color: #1c3245;
+    color: whitesmoke;
+    border: none;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    
+}
+
+.pole button:hover {
+    background-color: #305574;
+}
+
+.pole input {
+    padding: 0.5rem 1rem;
+    border: black solid;
+    border-radius: 4px;
+}
+h3{
+    text-align: center;
+}
+
+.vysledky{
+    color: #000033;
+}
+
+#exportBar button{
+  padding:.7rem 1rem;
+  font-size:.95rem;
+  border:none;
+  border-radius:4px;
+  cursor:pointer;
+  background:#1c3245;
+  color:#fff;
+  margin: 16px;
+}
+
+#exportBar button:hover {
+    background:#315779;
+}
+
+
+#vysledky, .vysledky { padding-left: 24px; }
+#vysledky > *, .vysledky > * { margin: 12px 0; }
+#vysledky .idx, .vysledky .idx { font-weight: 700; }

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+    <html lang="sk">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Romana Jančíková, druhá časť pohovoru Collabim</title>
+        <link rel="stylesheet" href="druhacast.css">
+    </head>
+    <body>
+        <header>
+            <h1>Search web</h1>
+        </header>
+          <main>
+            <h3>Enter your query and press Search</h3>
+
+            <form id="searchForm" class="pole">
+            <input id="dotaz" type="text" placeholder="Enter your query..." required> 
+            <button id="buttonVyhladat" type="submit">Search</button>
+            </form>
+
+            <h3>Your results:</h3>
+            <div id="vysledky"></div>
+
+            <div id="exportBar" style="display:none; margin:1rem 0;">
+            <button id="exportJsonl">Download JSON </button>
+            </div>
+            </main>
+        
+        <footer> 
+            <p> Romana Jančíková </p>
+            <p>Kysucké Nové Mesto, Slovakia</p>
+
+        </footer>
+        <script src="druhacast.js" defer></script>
+    </body>
+    </html>
